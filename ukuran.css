@@ -1,0 +1,16 @@
+/* Komputer & laptop: semua ukuran dikecilkan agar proporsional. HP tidak berubah. */
+@media(min-width:1024px){
+html{font-size:87.5%}
+body>header nav.wrap{height:3.5rem;width:min(76rem,94%)}
+body>header.small nav.wrap{height:3.2rem}
+body>header .logo-m img,body>header.small .logo-m img{height:1.9rem}
+body>header .logo-m img+img,body>header.small .logo-m img+img{height:1.5rem}
+body>header #menu .btn,body>header.small #menu .btn{height:2.6rem}
+body>header #menu .btn i{width:1.8rem;height:1.8rem}
+.hx{--u:min(calc((100vw - 16px)/1760),max(calc((100svh - 80px)/920),.56px))}
+.hx .hx-cards .hx-card{padding:calc(20*var(--u)) calc(24*var(--u))}
+.hx .hx-cards .hx-card small{font-size:max(11.5px,calc(14*var(--u)));line-height:1.45}
+.wa{width:3rem;height:3rem}
+#up{width:2.6rem;height:2.6rem}
+}
+@media(min-width:1800px){html{font-size:93.75%}}
