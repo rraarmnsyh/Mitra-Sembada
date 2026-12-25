@@ -1,0 +1,15 @@
+main div.road{width:100%;margin:0;height:10.5rem;border-radius:0;box-shadow:none;overflow:hidden;background:linear-gradient(#fff,#edf2fa 75%,#fff)}
+main div.road:before{content:"";position:absolute;left:0;right:0;bottom:.6rem;height:1.5rem;background:linear-gradient(#26395c,#0b1a33);border-top:2px solid #e8500e;animation:none;translate:none}
+main div.road:after{content:"";position:absolute;left:0;right:-90px;bottom:1.3rem;height:2px;background:repeating-linear-gradient(90deg,#ffffffb0 0 34px,transparent 34px 90px);animation:lane2 .7s linear infinite}
+@keyframes lane2{to{translate:-90px 0}}
+.stops{position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='70'%3E%3Cpath fill='%230b2545' fill-opacity='.07' d='M0 70V48h20V30h26v18h18V14h30v34h22V36h28v14q35-24 70 0h20V22h24v26h16V6h28v42h22V34h24v14h12v22z'/%3E%3C/svg%3E") repeat-x left bottom 2.1rem}
+.stops span{position:absolute;top:1.3rem;translate:-50% 0;font-size:.75rem;font-weight:700;color:#0b2545;text-align:center;white-space:nowrap}
+.stops span:after{content:"";display:block;width:9px;height:9px;margin:.4rem auto 0;border-radius:50%;background:#e8500e;box-shadow:0 0 0 5px #e8500e26}
+.stops:after{content:"";position:absolute;left:8%;right:10%;top:2.95rem;border-top:2px dashed #0b254526}
+main div.road .rig{width:15rem;bottom:1.15rem;z-index:2;animation:drive2 14s linear infinite}
+main div.road .rig svg{filter:drop-shadow(0 6px 5px #0b254540)}
+@keyframes drive2{from{left:-16rem}to{left:100%}}
+.wh{animation:spin .6s linear infinite;transform-box:fill-box;transform-origin:center}
+.band div.road{height:4.2rem;background:none}.band div.road:before,.band div.road:after,.band .stops{display:none}.band div.road .rig{width:9rem;bottom:0}
+@media(max-width:700px){main div.road{height:8rem}.stops span{font-size:.62rem;top:.7rem}.stops span:nth-child(even){display:none}.stops:after{top:2.15rem}main div.road .rig{width:9.5rem}}
+@media(prefers-reduced-motion:reduce){main div.road:after,main div.road .rig,.wh{animation:none}main div.road .rig{left:12%}}

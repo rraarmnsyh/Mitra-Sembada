@@ -1,0 +1,17 @@
+.hx .hx-stage{isolation:isolate}
+.hx .hx-stage:after{content:"";position:absolute;z-index:-1;left:8%;right:10%;bottom:1%;height:13%;border-radius:50%;background:radial-gradient(closest-side,#1a0c0899,transparent);filter:blur(10px);rotate:-6deg}
+.hx .hx-stage img{width:100%;object-fit:contain;filter:drop-shadow(0 18px 16px rgba(40,14,6,.28))}
+.hx-dots{display:flex;gap:.5rem;margin-top:1.4rem}.hx-dots button{width:1.6rem;height:5px;border-radius:9px;background:#0b254526;overflow:hidden;position:relative;transition:width .3s}.hx-dots button[aria-current]{width:3.6rem}.hx-dots button[aria-current]:after{content:"";position:absolute;inset:0;background:#e8500e;transform-origin:left;animation:fill 5s linear}
+@keyframes fill{from{scale:0 1}}
+.tx{animation:tx .6s ease-out both}@keyframes tx{from{opacity:0;translate:0 18px}}
+.hx .hx-cards{background:linear-gradient(120deg,#102f58f2,#081b35f5);backdrop-filter:blur(14px);border:1px solid #ffffff24;border-radius:22px;box-shadow:0 30px 50px -24px #000a;color:#fff}
+.hx .hx-cards:before{content:"";position:absolute;top:0;left:8%;right:8%;height:2px;background:linear-gradient(90deg,transparent,#ff8a3d,transparent)}
+.hx .hx-card{color:#fff}.hx .hx-card+.hx-card:before{background:linear-gradient(transparent,#ffffff40,transparent);top:14%;bottom:14%}
+.hx .hx-card>span{flex:1}.hx .hx-card small{color:#b9c6da}
+.hx .hx-card svg{border-radius:50%;background:linear-gradient(145deg,#ff7a2f,#d9430a);color:#fff;box-shadow:0 0 0 6px #ff7a2f22}
+.hx .hx-card:hover,.hx .hx-card:focus-visible{background:#ffffff12}
+.hx-card .go{flex:none;display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;border:1px solid #ffffff38;font-style:normal;transition:background .3s,rotate .3s}.hx-card:hover .go{background:#e8500e;border-color:#e8500e;rotate:-45deg}
+@media(min-width:1024px){.hx .hx-stage{left:calc(700*var(--u));top:calc(54*var(--u));width:calc(690*var(--u))}.hx .hx-stage img{height:calc(500*var(--u))}
+.hx .hero-copy h1{min-height:3.45em}.hx .hero-copy p{min-height:3.4em}}
+@media(max-width:1023px){.hx-card .go{display:none}.hx-dots{justify-content:center;margin-top:.8rem}}
+.wa.off{opacity:0;visibility:hidden}

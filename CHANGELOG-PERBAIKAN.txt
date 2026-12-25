@@ -1,0 +1,18 @@
+PT MITRA SEMBADA EXPRESS — CATATAN PERBAIKAN VISUAL
+
+Yang sudah diperbaiki pada paket ini:
+1. Menambahkan polish.css sebagai lapisan visual baru tanpa mengganti struktur utama website.
+2. Mengganti hero menjadi tampilan clean corporate dua kolom dengan latar terang.
+3. Menghilangkan background jalan/senja pada hero agar fokus tertuju pada headline dan visual armada.
+4. Merapikan header, ukuran logo, jarak navigasi, dan tombol CTA.
+5. Merapikan kartu keunggulan, tipografi, spacing, border, shadow, serta tampilan layanan dan katalog.
+6. Mengganti headline dan deskripsi hero agar lebih langsung menjelaskan layanan perusahaan.
+7. Memperjelas judul layanan pengiriman dan mengganti singkatan POD dengan istilah serah terima.
+8. Menambahkan metadata theme-color dan Open Graph dasar.
+9. Mempertahankan struktur layanan, katalog armada, filter, formulir WhatsApp, FAQ, galeri, dan kontak.
+10. Menambahkan PROMPT_CLAUDE.md sebagai prompt lanjutan untuk audit dan penyempurnaan proyek.
+
+Catatan:
+- Ini adalah revisi visual awal berbasis source code dan aset yang tersedia.
+- Data armada, kapasitas, dimensi, alamat, nomor telepon, dan email tidak diverifikasi ulang secara eksternal; konten yang ada dipertahankan.
+- Sebelum dipublikasikan, uji kembali seluruh interaksi, link kontak, tampilan mobile, dan foto armada di hosting sebenarnya.

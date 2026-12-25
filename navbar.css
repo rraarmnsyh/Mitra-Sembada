@@ -1,0 +1,22 @@
+body>header{background:transparent;box-shadow:none;backdrop-filter:none;padding-top:.55rem}
+body>header nav.wrap{position:relative;width:min(84rem,96%);max-width:none;height:4.1rem;margin:0 auto;padding:0 .55rem 0 1.3rem;border-radius:9rem;background:#ffffffe0;backdrop-filter:blur(16px) saturate(1.6);border:1px solid #0b254514;box-shadow:0 14px 34px -20px #0b254566;transition:height .3s,background .3s,box-shadow .3s}
+body>header nav.wrap:after{content:"";position:absolute;left:12%;right:12%;bottom:-1px;height:2px;background:linear-gradient(90deg,transparent,#e8500e,transparent)}
+body>header.small nav.wrap{height:3.6rem;background:#fffffff5;box-shadow:0 18px 36px -18px #0b254580}
+body>header .logo-d{display:none}body>header .logo-m{display:flex;align-items:center;gap:.6rem}
+body>header .logo-m img{height:2.3rem;width:auto}body>header .logo-m img+img{height:1.75rem}
+body>header.small .logo-m img{height:2rem}body>header.small .logo-m img+img{height:1.55rem}
+@media(min-width:1024px){
+body>header #menu{gap:.15rem}
+body>header #menu a:not(.btn){font-size:.8rem;font-weight:700;text-transform:none;color:#2b3b5c;border:0;border-radius:9rem;padding:.5rem .85rem;transition:background .25s,color .25s}
+body>header #menu a:not(.btn):hover{background:#0b25450f;color:#0b2545}
+body>header #menu a.on:not(.btn){background:#0b2545;color:#fff;box-shadow:0 8px 16px -8px #0b2545}
+body>header #menu .btn{margin-left:.7rem;height:3rem;display:flex;align-items:center;border-radius:9rem;padding:0 .45rem 0 1.25rem;font-size:.85rem;background:linear-gradient(120deg,#ff7a2f,#d9430a);box-shadow:0 10px 20px -10px #e8500e}
+body>header.small #menu .btn{height:2.7rem}
+body>header #menu .btn i{width:2.1rem;height:2.1rem;transition:rotate .3s}body>header #menu .btn:hover i{rotate:-45deg}}
+@media(min-width:1024px) and (max-width:1180px){body>header #menu a:not(.btn){padding:.45rem .5rem;font-size:.75rem}body>header #menu .btn i{display:none}body>header #menu .btn{padding:0 1rem;margin-left:.3rem}body>header .logo-m img+img{display:none}}
+@media(max-width:1023px){body>header nav.wrap{padding:0 .5rem 0 1rem}
+body>header #menu{top:calc(100% + .5rem);border-radius:1.25rem;border:1px solid #0b254514;box-shadow:0 24px 40px -18px #0b254566;gap:.25rem;padding:.8rem}
+body>header #menu a:not(.btn){padding:.6rem .9rem;border:0;border-radius:.7rem}body>header #menu a.on:not(.btn){background:#0b2545;color:#fff}
+#burger{border-radius:50%}}
+@media(max-width:380px){body>header .logo-m img{height:1.7rem}body>header .logo-m img+img{height:1.35rem}}
+body>header{border:0!important;box-shadow:none!important}

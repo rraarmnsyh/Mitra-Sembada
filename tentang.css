@@ -1,0 +1,66 @@
+.ab-cta,.ab-strip,.ab,.ab-stats{--t:#0d3b43;--o:#e8500e}
+.ab-cta svg:not(.ab-boxes),.ab svg,.ab-strip svg,.ab-stats svg{width:1.6rem;height:1.6rem;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.ab-cta{position:relative;overflow:hidden;display:grid;grid-template-columns:1.15fr 1fr;align-items:end;min-height:27rem;color:#fff;background:linear-gradient(100deg,rgba(13,59,67,.97) 35%,rgba(13,59,67,.78)),url(assets/lapangan2.webp) center/cover}
+.ab-cta:before{content:"";position:absolute;right:0;bottom:0;width:38%;height:45%;background:var(--o);opacity:.9;clip-path:polygon(100% 0,100% 100%,0 100%)}
+.ab-truck{position:relative;align-self:end;padding:2.5rem 0 1.2rem}
+.ab-truck img{display:block;width:84%;filter:drop-shadow(0 18px 14px rgba(0,0,0,.45))}
+.ab-boxes{position:absolute;right:-2%;bottom:.6rem;width:30%;filter:drop-shadow(0 12px 8px rgba(0,0,0,.4))}
+.ab-cta-text{position:relative;align-self:center;padding:3rem 6vw 3rem 3rem}
+.ab-cta h2,.ab h2{font-size:clamp(1.7rem,3.2vw,2.8rem);font-weight:800;line-height:1.15}
+.ab-cta p{margin:1rem 0 1.6rem;max-width:28rem;color:#cfe0e2}
+.ab-btn{display:inline-flex;align-items:center;gap:1rem;padding:.9rem 1.5rem;border-radius:.4rem;background:var(--o);color:#fff;font-weight:700;font-size:.85rem;position:relative;overflow:hidden;transition:translate .25s,box-shadow .25s}
+.ab-btn:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.4),transparent 65%);translate:-110% 0;transition:translate .6s}
+.ab-btn:hover{translate:0 -3px;box-shadow:0 12px 24px rgba(0,0,0,.22)}.ab-btn:hover:after{translate:110% 0}
+.ab-btn.dark{background:var(--t)}
+.ab-strip{display:flex;overflow:hidden;background:#fff;border-bottom:1px solid #e6edee;padding:1.6rem 0;color:#52717a}
+.ab-strip ul{display:flex;flex:none;min-width:100%;justify-content:space-around;gap:3rem;padding-right:3rem;animation:abm 28s linear infinite}
+.ab-strip li{display:flex;align-items:center;gap:.6rem;font-weight:800;text-transform:uppercase;font-size:.95rem;transition:color .25s,scale .25s}.ab-strip li:hover{color:var(--o);scale:1.08}
+.ab-strip:hover ul{animation-play-state:paused}@keyframes abm{to{translate:-100% 0}}
+.ab{overflow:hidden;padding:5.5rem 0;background:radial-gradient(#d8e3e5 1px,transparent 1.5px) 0 0/18px 18px,#fff;color:var(--t)}
+.ab-in{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;width:min(72rem,100% - 2.5rem);margin:auto}
+.ab-tag{display:inline-block;margin-bottom:.8rem;padding:.3rem .7rem;border-radius:.3rem;background:#fdeadf;color:var(--o);font-weight:700}
+.ab-tabs{display:flex;gap:.4rem;margin:1.4rem 0 1rem;border-bottom:1px solid #dbe5e7}
+.ab-tabs button{padding:.55rem 1.1rem;font-weight:700;border-bottom:3px solid transparent;cursor:pointer}.ab-tabs [aria-selected=true]{color:var(--o);border-color:var(--o)}
+.ab-pane{color:#4b6369;line-height:1.75;animation:abup .45s}@keyframes abup{from{opacity:0;translate:0 12px}}
+.ab-misi{list-style:disc;padding-left:1.1rem}
+.ab-list{display:grid;grid-template-columns:1fr 1fr;gap:.7rem 1rem;margin:1.5rem 0 2rem;font-weight:600;font-size:.92rem}
+.ab-list li{transition:translate .25s}.ab-list li:hover{translate:6px 0}.ab-list li:before{content:"»";margin-right:.5rem;color:var(--o);font-weight:800}
+.ab-act{display:flex;flex-wrap:wrap;align-items:center;gap:1.6rem}
+.ab-call{display:flex;align-items:center;gap:.7rem;font-size:.82rem}.ab-call svg{box-sizing:content-box;padding:.7rem;border-radius:50%;background:#fdeadf;color:var(--o)}.ab-call b{display:block;font-size:1.05rem}
+.ab-art{position:relative;height:32rem;perspective:1000px}
+.ab-art img{position:absolute;object-fit:cover;transition:transform .2s ease-out,scale .4s}.ab-art img:hover{scale:1.03}
+.ab-art .p1{left:0;top:0;width:60%;height:84%;border-radius:10rem 1rem 1rem 1rem;transform:translate(var(--x,0),var(--y,0))}
+.ab-art .p2{right:0;top:18%;width:52%;height:66%;border:.5rem solid #fff;border-radius:1rem 1rem 7rem 1rem;box-shadow:0 20px 40px rgba(13,59,67,.25);transform:translate(calc(var(--x,0px)*-1.6),calc(var(--y,0px)*-1.6))}
+.ab-badge{position:absolute;left:8%;bottom:0;display:flex;align-items:center;gap:.9rem;padding:1.1rem 1.6rem;border-radius:1rem;background:var(--o);color:#fff;font-weight:700;line-height:1.25;box-shadow:0 14px 28px rgba(232,80,14,.35);animation:abf 4s ease-in-out infinite}
+.ab-badge b{font-size:3rem;line-height:1}@keyframes abf{50%{translate:0 -10px}}
+.ab-chev{position:absolute;right:6%;top:0;display:grid}.ab-chev i{width:2rem;height:1.1rem;margin-top:-.15rem;background:var(--o);clip-path:polygon(50% 0,100% 70%,100% 100%,50% 35%,0 100%,0 70%);animation:abc 1.4s infinite}
+.ab-chev i:nth-child(1){animation-delay:.45s}.ab-chev i:nth-child(2){animation-delay:.3s}.ab-chev i:nth-child(3){animation-delay:.15s}@keyframes abc{50%{opacity:.2}}
+.ab-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:4rem max(1.25rem,50% - 36rem);color:#fff;background:linear-gradient(rgba(13,59,67,.93),rgba(13,59,67,.93)),url(assets/lapangan10.webp) center/cover fixed}
+.ab-stat{display:flex;align-items:center;gap:1rem;padding:1.4rem;border:1px solid rgba(255,255,255,.14);border-radius:.8rem;background:radial-gradient(10rem at var(--mx,-20rem) var(--my,0),rgba(232,80,14,.45),transparent) rgba(255,255,255,.05);transition:translate .3s,border-color .3s}
+.ab-stat:hover{translate:0 -6px;border-color:var(--o)}.ab-stat svg{width:2.8rem;height:2.8rem;color:#ff8a4c}.ab-stat b{display:block;font-size:2.2rem;line-height:1.1}.ab-stat span{font-size:.85rem;color:#cfe0e2}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1)}.js .rv.on{opacity:1;transform:none}
+.js .ab-truck.rv{opacity:1;transform:none}.js .ab-truck img{translate:-105% 0;transition:translate 1.3s cubic-bezier(.2,.8,.2,1)}.js .ab-truck.on img{translate:0}
+.js .bx{opacity:0;translate:0 -60px;transition:.5s cubic-bezier(.3,1.5,.5,1) calc(1s + var(--i)*.18s)}.js .on .bx{opacity:1;translate:0}
+@media(max-width:900px){.ab-cta,.ab-in{grid-template-columns:minmax(0,1fr)}.ab-cta-text{order:-1;padding:3rem 1.25rem 0}.ab-truck{padding-top:1rem}
+.ab{padding:3.5rem 0}.ab-in{gap:2.5rem}.ab-art{height:22rem}.ab-badge{padding:.8rem 1.1rem}.ab-badge b{font-size:2.2rem}
+.ab-stats{grid-template-columns:1fr 1fr;gap:.7rem;padding:2.5rem 1rem;background-attachment:scroll}.ab-stat{flex-direction:column;text-align:center;gap:.5rem;padding:1.1rem .6rem}}
+@media(prefers-reduced-motion:reduce){.ab-strip ul,.ab-badge,.ab-chev i{animation:none}}
+
+/* rapi & selaras warna logo */
+.ab-cta,.ab-strip,.ab,.ab-stats{--t:#0B2545}
+.ab-cta{grid-template-columns:1fr 1fr;gap:3rem;align-items:center;min-height:0;padding:0 max(1.25rem,50% - 36rem);background:linear-gradient(105deg,#0B2545 30%,#13335c)}
+.ab-cta:before{display:none}.ab-cta p{color:#c9d5e6}
+.ab-cta-text{padding:4rem 0}.ab-cta h2,.ab h2{font-size:clamp(1.6rem,2.6vw,2.3rem)}
+.ab-truck{align-self:center;padding:2.5rem 0}.ab-truck img{width:100%;max-width:26rem;margin:auto;filter:drop-shadow(0 14px 12px rgba(0,0,0,.35))}
+.ab-strip li{font-size:.8rem;letter-spacing:.04em;color:#64748b}
+.ab{background:#fff}.ab-btn{border-radius:.5rem}
+.ab-art{display:grid;grid-template-columns:1fr 1fr;gap:1rem;height:28rem}
+.ab-art .p1,.ab-art .p2{position:static;width:100%;height:25rem;min-height:0;border:0;border-radius:1rem;box-shadow:none;transform:none}
+.ab-art .p2{margin-top:3rem}
+.ab-badge{left:50%;bottom:0;translate:-50% 0;animation:none;white-space:nowrap;background:#0B2545;border:.35rem solid #fff;box-shadow:0 12px 26px rgba(11,37,69,.2)}
+.ab-badge b{font-size:2.4rem;color:#ff8a4c}
+.ab-stats{gap:0;padding-top:2.5rem;padding-bottom:2.5rem;background:#0B2545}
+.ab-stat{justify-content:center;border:0;border-left:1px solid rgba(255,255,255,.14);border-radius:0;background:none}
+.ab-stat:first-child{border-left:0}.ab-stat:hover{translate:0 -4px}.ab-stat svg{width:2.3rem;height:2.3rem}
+@media(max-width:900px){.ab-cta{grid-template-columns:minmax(0,1fr);gap:0}.ab-cta-text{padding:3rem 0 0}.ab-truck{padding:1.5rem 0 2rem}.ab-truck img{max-width:17rem}
+.ab-art{height:19rem;gap:.7rem}.ab-art .p1,.ab-art .p2{height:16rem}.ab-art .p2{margin-top:2rem}.ab-stat{border:0}}

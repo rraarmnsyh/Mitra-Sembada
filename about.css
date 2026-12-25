@@ -1,0 +1,46 @@
+/* Bagian "Tentang kami" */
+section.ab{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(#0b254517 1px,transparent 1.6px) 0 0/22px 22px,linear-gradient(120deg,#fff 0 30%,#eef3fa 70%,#fff3ec)}
+section.ab:before{content:"";position:absolute;z-index:-1;top:0;bottom:0;right:0;width:40%;background:repeating-linear-gradient(135deg,#ffffff0a 0 2px,transparent 2px 18px),linear-gradient(160deg,#143a6b,#081c38);clip-path:polygon(24% 0,100% 0,100% 100%,0 100%)}
+section.ab:after{content:"";position:absolute;z-index:-1;left:-9rem;bottom:-9rem;width:24rem;height:24rem;border-radius:50%;border:3rem solid #e8500e14}
+section.ab .ab-tabs{display:inline-flex;gap:.25rem;padding:.3rem;border:1px solid #0b254514;border-radius:9rem;background:#fff;box-shadow:0 10px 24px -16px #0b254566}
+section.ab .ab-tabs button{border:0;border-radius:9rem;padding:.5rem 1.3rem;transition:background .25s,color .25s}
+section.ab .ab-tabs [aria-selected=true]{background:#0b2545;color:#fff}
+section.ab .ab-list{gap:.65rem}
+section.ab .ab-list li{display:flex;align-items:center;gap:.7rem;padding:.6rem .75rem;border-radius:.9rem;background:#fff;border:1px solid #0b254512;box-shadow:0 12px 22px -18px #0b254580;transition:translate .25s,border-color .25s}
+section.ab .ab-list li:before{content:none}
+section.ab .ab-list li:hover{translate:0 -3px;border-color:#e8500e}
+section.ab .ab-list svg{box-sizing:content-box;width:1.15rem;height:1.15rem;padding:.45rem;border-radius:.6rem;background:#fff0e7;color:#e8500e}
+section.ab .ab-art{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:1fr 1fr;gap:1rem;height:32rem}
+section.ab .ab-art img{position:static;width:100%;height:100%;min-height:0;margin:0;object-fit:cover;transform:none;border:.35rem solid #fff;border-radius:1.2rem;box-shadow:0 24px 40px -22px #000a}
+section.ab .ab-art .p1{grid-row:1/3;border-radius:12rem 12rem 1.2rem 1.2rem}
+section.ab .ab-art .p2{border-radius:1.2rem 5rem 1.2rem 1.2rem}
+section.ab .ab-art .p3{border-color:#e8500e;border-radius:1.2rem 1.2rem 5rem 1.2rem}
+section.ab .ab-badge{left:27%;bottom:-1.25rem}
+@media(max-width:900px){
+section.ab{padding:2.75rem 0}
+section.ab:before{width:100%;top:auto;height:19rem;clip-path:polygon(0 18%,100% 0,100% 100%,0 100%)}
+section.ab .ab-list{grid-template-columns:1fr 1fr;gap:.45rem;margin:1.1rem 0 1.25rem}
+section.ab .ab-list li{gap:.45rem;padding:.45rem;font-size:.72rem;line-height:1.3}
+section.ab .ab-list svg{width:.95rem;height:.95rem;padding:.35rem}
+section.ab .ab-art{height:19rem;gap:.55rem;margin-top:2rem}
+section.ab .ab-art .p1{border-radius:7rem 7rem 1rem 1rem}
+section.ab .ab-badge{bottom:-1rem}
+}
+
+/* HP: foto tersusun 1 besar + 2 kecil, angka jadi satu kartu ringkas */
+@media(max-width:767px){
+section.ab{padding:2.25rem 0 1.25rem;background:radial-gradient(#0b254514 1px,transparent 1.6px) 0 0/20px 20px,linear-gradient(#fff,#f1f5fb 75%,#fff)}
+section.ab:before,section.ab .ab-badge{display:none}
+section.ab .ab-art{grid-template-columns:1fr 1fr;grid-template-rows:12.5rem 8rem;height:auto;gap:.5rem;margin-top:1.25rem}
+section.ab .ab-art img{border:0;box-shadow:0 14px 24px -18px #0b2545}
+section.ab .ab-art .p1{grid-column:1/-1;grid-row:auto;object-position:center 40%;border-radius:1.25rem 3.5rem .5rem .5rem}
+section.ab .ab-art .p2{border-radius:.5rem .5rem .5rem 1.25rem}
+section.ab .ab-art .p3{border-radius:.5rem .5rem 3.5rem .5rem;border-bottom:4px solid #e8500e}
+section.ab-stats{margin:0 1rem 1.5rem;padding:.35rem;gap:0;grid-template-columns:1fr 1fr;border-radius:1.15rem;background:linear-gradient(135deg,#143a6b,#0b2545);box-shadow:0 18px 30px -20px #0b2545}
+section.ab-stats .ab-stat{flex-direction:row;justify-content:flex-start;text-align:left;gap:.6rem;padding:.8rem .65rem;border:0;border-radius:0;opacity:1}
+section.ab-stats .ab-stat:nth-child(even){border-left:1px solid #ffffff1f}
+section.ab-stats .ab-stat:nth-child(n+3){border-top:1px solid #ffffff1f}
+section.ab-stats .ab-stat svg{box-sizing:content-box;width:1.15rem;height:1.15rem;padding:.45rem;border-radius:.65rem;background:#ffffff14}
+section.ab-stats .ab-stat b{font-size:1.35rem}
+section.ab-stats .ab-stat span{display:block;font-size:.68rem;line-height:1.3}
+}

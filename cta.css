@@ -1,0 +1,34 @@
+/* Bagian "Muatan siap" */
+section.ab-cta{isolation:isolate;gap:2rem;padding-bottom:6rem;background:linear-gradient(105deg,#0a2650f5 15%,#0d427fd9 60%,#0a2e5ef0),url(assets/lapangan10.webp) center/cover}
+section.ab-cta>.deco{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.deco.grid-dot{background:radial-gradient(#ffffff26 1px,transparent 1.6px) 0 0/22px 22px;-webkit-mask:linear-gradient(90deg,transparent 35%,#000)}
+section.ab-cta svg.route{fill:none;stroke:#ffffff55;stroke-width:2;width:100%;height:100%}
+.route .way{stroke-dasharray:8 10;animation:way 1.6s linear infinite}
+.route circle{fill:#ff7a33;stroke:#ff7a3355;stroke-width:10;animation:blink 2.4s ease-in-out infinite}
+section.ab-cta svg.zig{position:absolute;left:0;bottom:-1px;width:100%;height:8rem;stroke:none;z-index:0;pointer-events:none}
+section.ab-cta .ab-truck{z-index:1;padding:2.5rem 0 0;margin-bottom:-4.5rem;align-self:end}
+section.ab-cta .ab-truck img{width:100%;max-width:38rem;filter:drop-shadow(0 22px 14px #0008) saturate(1.08)}
+.ab-truck .tag{position:absolute;padding:.55rem .95rem;border-radius:.7rem;background:#fff;color:#0b2545;font-weight:800;font-size:.8rem;border-left:4px solid #e8500e;box-shadow:0 14px 26px -12px #000a;animation:bob 4s ease-in-out infinite}
+.tag.t1{left:0;top:1.5rem}.tag.t2{right:0;bottom:22%;animation-delay:-2s}
+.cta-pts{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.5rem}
+.cta-pts li{border:1px solid #ffffff40;background:#ffffff14;border-radius:9rem;padding:.3rem .85rem;font-size:.8rem;font-weight:600}
+.cta-pts li:before{content:"✓ ";color:#ff8a4c}
+.cta-acts{display:flex;flex-wrap:wrap;gap:.75rem}
+.cta-wa{display:inline-flex;align-items:center;padding:.9rem 1.4rem;border:1.5px solid #ffffff70;border-radius:.4rem;font-weight:700;font-size:.85rem;transition:background .25s,color .25s}
+.cta-wa:hover{background:#fff;color:#0b2545}
+@keyframes way{to{stroke-dashoffset:-36}}
+@keyframes blink{50%{stroke-width:18;stroke-opacity:.2}}
+@keyframes bob{50%{translate:0 -8px}}
+@media(max-width:900px){
+section.ab-cta{gap:0;padding-bottom:4rem}
+section.ab-cta .ab-cta-text{padding:2.5rem 0 0}
+section.ab-cta .ab-truck{margin-bottom:-2rem;padding-top:1.25rem}
+section.ab-cta .ab-truck img{max-width:28rem}
+section.ab-cta svg.zig{height:4.5rem}
+.ab-truck .tag{font-size:.68rem;padding:.35rem .65rem}.tag.t1{top:.25rem}.tag.t2{bottom:8%}
+}
+
+/* sambungan halus dari bagian atas */
+.hx::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12rem;pointer-events:none;background:linear-gradient(transparent,#0a265040 35%,#0a2650b0 70%,#0a2650)}
+.hx .hx-frame{z-index:1}
+section.ab-cta{margin-top:0;border-radius:0;box-shadow:none;background:linear-gradient(#0a2650,#0a265000 9rem),linear-gradient(105deg,#0a2650f5 15%,#0d427fd9 60%,#0a2e5ef0),url(assets/lapangan10.webp) center/cover}

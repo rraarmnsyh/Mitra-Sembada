@@ -1,0 +1,18 @@
+/* latar terang memudar ke putih di tepi atas dan bawah */
+#layanan,.bg-arm,.sec:has(.why),#cakupan{box-shadow:inset 0 90px 60px -40px #fff,inset 0 -90px 60px -40px #fff}
+/* bagian gelap: lembaran bersudut lengkung */
+.ab-cta,.band,.gl,#rfq,.bg-faq{position:relative;z-index:1;border-radius:2.5rem 2.5rem 0 0;margin-top:-2.5rem}
+.ab-cta{margin-top:-1.25rem;border-radius:1.5rem 1.5rem 0 0}
+.band{margin-top:0;border-radius:2.5rem;overflow:hidden;box-shadow:0 30px 50px -36px #0b2545}
+.gl{margin-top:0;box-shadow:0 -24px 45px -28px #0b254599;padding-bottom:7rem}
+.bg-faq{box-shadow:0 -20px 40px -26px #000a;background:linear-gradient(#fff 55%,#fff6f0 80%,#fff)}
+#rfq{box-shadow:0 -24px 45px -28px #0b254599;padding-bottom:6rem}
+footer.bg-navy{position:relative;z-index:2;margin-top:-2.5rem;border:0;border-radius:2.5rem 2.5rem 0 0;box-shadow:0 -18px 30px -22px #000c}
+footer.bg-navy:before{content:"";position:absolute;top:0;left:10%;right:10%;height:3px;background:linear-gradient(90deg,transparent,#e8500e,transparent)}
+.cta{box-shadow:none}
+/* jalan pemisah: kapsul, bukan garis penuh */
+main .road{width:min(1100px,92%);margin:1rem auto;border-radius:9rem;height:3.4rem;box-shadow:0 16px 28px -18px #0b2545}
+main .rig{width:5rem;bottom:.6rem}
+.band .road{box-shadow:none;border-radius:0}
+@media(max-width:700px){.ab-cta,.band,.gl,#rfq,.bg-faq,footer.bg-navy{border-radius:1.4rem 1.4rem 0 0}.band{border-radius:1.4rem}}
+.ab-stats{position:relative;z-index:1;border-radius:2.5rem;box-shadow:0 26px 40px -30px #0b2545}
